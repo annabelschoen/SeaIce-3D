@@ -1,6 +1,6 @@
 # SeaIce-3D
 
-A 3D finite volume model of heat transfer through snow and sea ice, and the resulting ice growth (Fortran).
+A 3D finite volume model of heat transfer through (spatially variable) snow and sea ice, and the resulting ice growth (Fortran).
 
 **Inputs:** snow depth distribution (SnowDunes / SnowModel); snow density, snow thermal conductivity, and skin/surface temperature (or met forcing). Add your data directories at the top of seaice3d.f.
 
