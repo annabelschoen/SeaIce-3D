@@ -6,6 +6,6 @@ A 3D finite volume model of heat transfer through (spatially variable) snow and 
 
 **Outputs:** temperature, grid cell type (air, snow, ice, ocean), ice thickness, and heat fluxes.
 
-**Contact:** Annabel Schön (annabel.schoen@gmail.com)for help with running the model.
+**Contact:** Annabel Schön (annabel.schoen@gmail.com) for help with running the model.
 
 Copyright (c) 2026 Annabel Schön and Glen Liston. All rights reserved.
